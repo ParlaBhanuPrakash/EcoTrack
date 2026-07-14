@@ -1,0 +1,433 @@
+{
+  "users": {
+    "9482a4ed-0637-43a6-bbc6-ee1314e12670": {
+      "userId": "9482a4ed-0637-43a6-bbc6-ee1314e12670",
+      "name": "Test User",
+      "email": "test_1783962831@example.com",
+      "carbonBudget": 6.5,
+      "streakCount": 0,
+      "longestStreak": 0,
+      "lastLogDate": null,
+      "badges": [],
+      "password_hash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    },
+    "43794e45-f602-4dad-a740-a6e07bb1ba57": {
+      "userId": "43794e45-f602-4dad-a740-a6e07bb1ba57",
+      "name": "Test User",
+      "email": "test_1783962842@example.com",
+      "carbonBudget": 6.5,
+      "streakCount": 1,
+      "longestStreak": 1,
+      "lastLogDate": null,
+      "badges": [
+        {
+          "id": "daily_logger",
+          "name": "Daily Logger",
+          "description": "Log your daily carbon footprint for the first time.",
+          "icon": "\ud83d\udcdd",
+          "earnedDate": "2026-07-13"
+        }
+      ],
+      "password_hash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    },
+    "90877d17-4a67-40c0-ada5-a111162e051a": {
+      "userId": "90877d17-4a67-40c0-ada5-a111162e051a",
+      "name": "Test User",
+      "email": "test_1783962863@example.com",
+      "carbonBudget": 6.5,
+      "streakCount": 1,
+      "longestStreak": 1,
+      "lastLogDate": null,
+      "badges": [
+        {
+          "id": "daily_logger",
+          "name": "Daily Logger",
+          "description": "Log your daily carbon footprint for the first time.",
+          "icon": "\ud83d\udcdd",
+          "earnedDate": "2026-07-13"
+        }
+      ],
+      "password_hash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    },
+    "d07cd21d-5860-4f70-af19-479334f7e5dc": {
+      "userId": "d07cd21d-5860-4f70-af19-479334f7e5dc",
+      "name": "Test User",
+      "email": "test_1783963380@example.com",
+      "carbonBudget": 6.5,
+      "streakCount": 1,
+      "longestStreak": 1,
+      "lastLogDate": null,
+      "badges": [
+        {
+          "id": "daily_logger",
+          "name": "Daily Logger",
+          "description": "Log your daily carbon footprint for the first time.",
+          "icon": "\ud83d\udcdd",
+          "earnedDate": "2026-07-13"
+        }
+      ],
+      "password_hash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    },
+    "8a919e59-832d-4ac2-8bbe-a5371a3e07ca": {
+      "userId": "8a919e59-832d-4ac2-8bbe-a5371a3e07ca",
+      "name": "Test User",
+      "email": "test_1783963491@example.com",
+      "carbonBudget": 6.5,
+      "streakCount": 1,
+      "longestStreak": 1,
+      "lastLogDate": null,
+      "badges": [
+        {
+          "id": "daily_logger",
+          "name": "Daily Logger",
+          "description": "Log your daily carbon footprint for the first time.",
+          "icon": "\ud83d\udcdd",
+          "earnedDate": "2026-07-13"
+        }
+      ],
+      "password_hash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+    },
+    "a0450c1a-1fee-4b49-8f3c-67aa137b3b67": {
+      "userId": "a0450c1a-1fee-4b49-8f3c-67aa137b3b67",
+      "name": "bhanu",
+      "email": "bhanu@gmail.com",
+      "carbonBudget": 5.0,
+      "streakCount": 1,
+      "longestStreak": 1,
+      "lastLogDate": null,
+      "badges": [
+        {
+          "id": "daily_logger",
+          "name": "Daily Logger",
+          "description": "Log your daily carbon footprint for the first time.",
+          "icon": "\ud83d\udcdd",
+          "earnedDate": "2026-07-13"
+        },
+        {
+          "id": "green_commuter",
+          "name": "Green Commuter",
+          "description": "Log walking, cycling, or public transport with zero or ultra-low travel emissions.",
+          "icon": "\ud83d\udeb2",
+          "earnedDate": "2026-07-13"
+        }
+      ],
+      "password_hash": "5ca462b3cabd2b7e735cecc7ad67c163bdf1edf26aa904ad241fea980b4f7379"
+    }
+  },
+  "activities": {
+    "46a4a9f4-4219-494c-bce1-e83dfd2c4d6e": {
+      "activityId": "46a4a9f4-4219-494c-bce1-e83dfd2c4d6e",
+      "userId": "43794e45-f602-4dad-a740-a6e07bb1ba57",
+      "date": "2026-07-13",
+      "category": "travel",
+      "emissionValue": 1.7999999999999998,
+      "metadata": {
+        "transportType": "Petrol Car",
+        "distance": 20.0,
+        "passengers": 2
+      },
+      "timestamp": "2026-07-13T22:44:02.342204"
+    },
+    "cb684589-20eb-4876-8fd7-1aaafb2a04f7": {
+      "activityId": "cb684589-20eb-4876-8fd7-1aaafb2a04f7",
+      "userId": "90877d17-4a67-40c0-ada5-a111162e051a",
+      "date": "2026-07-13",
+      "category": "travel",
+      "emissionValue": 1.7999999999999998,
+      "metadata": {
+        "transportType": "Petrol Car",
+        "distance": 20.0,
+        "passengers": 2
+      },
+      "timestamp": "2026-07-13T22:44:23.777141"
+    },
+    "8bc8d68d-a9d6-41e0-98c2-6a0b0b484b0d": {
+      "activityId": "8bc8d68d-a9d6-41e0-98c2-6a0b0b484b0d",
+      "userId": "90877d17-4a67-40c0-ada5-a111162e051a",
+      "date": "2026-07-13",
+      "category": "food",
+      "emissionValue": 2.75,
+      "metadata": {
+        "dietCategory": "Vegetarian",
+        "foodWaste": true
+      },
+      "timestamp": "2026-07-13T22:44:23.779129"
+    },
+    "df5f250f-c56e-4edc-b708-765c1ca55d68": {
+      "activityId": "df5f250f-c56e-4edc-b708-765c1ca55d68",
+      "userId": "90877d17-4a67-40c0-ada5-a111162e051a",
+      "date": "2026-07-13",
+      "category": "energy",
+      "emissionValue": 3.311,
+      "metadata": {
+        "electricity": 8.0,
+        "appliances": {
+          "Laptop/Computer": 5.0,
+          "Television": 2.0
+        },
+        "renewable": false
+      },
+      "timestamp": "2026-07-13T22:44:23.780066"
+    },
+    "84e34ee4-1473-4b09-9069-4375f98ba282": {
+      "activityId": "84e34ee4-1473-4b09-9069-4375f98ba282",
+      "userId": "d07cd21d-5860-4f70-af19-479334f7e5dc",
+      "date": "2026-07-13",
+      "category": "travel",
+      "emissionValue": 1.7999999999999998,
+      "metadata": {
+        "transportType": "Petrol Car",
+        "distance": 20.0,
+        "passengers": 2
+      },
+      "timestamp": "2026-07-13T22:53:00.042767"
+    },
+    "10aa4038-47b6-4634-ae0f-a511d881b248": {
+      "activityId": "10aa4038-47b6-4634-ae0f-a511d881b248",
+      "userId": "d07cd21d-5860-4f70-af19-479334f7e5dc",
+      "date": "2026-07-13",
+      "category": "food",
+      "emissionValue": 2.75,
+      "metadata": {
+        "dietCategory": "Vegetarian",
+        "foodWaste": true
+      },
+      "timestamp": "2026-07-13T22:53:00.045271"
+    },
+    "95b59148-66ff-4170-945b-5dbb264c6ede": {
+      "activityId": "95b59148-66ff-4170-945b-5dbb264c6ede",
+      "userId": "d07cd21d-5860-4f70-af19-479334f7e5dc",
+      "date": "2026-07-13",
+      "category": "energy",
+      "emissionValue": 3.311,
+      "metadata": {
+        "electricity": 8.0,
+        "appliances": {
+          "Laptop/Computer": 5.0,
+          "Television": 2.0
+        },
+        "renewable": false
+      },
+      "timestamp": "2026-07-13T22:53:00.046326"
+    },
+    "c34c079f-60c9-45bb-956a-179924c7e000": {
+      "activityId": "c34c079f-60c9-45bb-956a-179924c7e000",
+      "userId": "8a919e59-832d-4ac2-8bbe-a5371a3e07ca",
+      "date": "2026-07-13",
+      "category": "travel",
+      "emissionValue": 1.7999999999999998,
+      "metadata": {
+        "transportType": "Petrol Car",
+        "distance": 20.0,
+        "passengers": 2
+      },
+      "timestamp": "2026-07-13T22:54:51.564289"
+    },
+    "70e6e165-ced7-46d5-be67-29607337b1e7": {
+      "activityId": "70e6e165-ced7-46d5-be67-29607337b1e7",
+      "userId": "8a919e59-832d-4ac2-8bbe-a5371a3e07ca",
+      "date": "2026-07-13",
+      "category": "food",
+      "emissionValue": 2.75,
+      "metadata": {
+        "dietCategory": "Vegetarian",
+        "foodWaste": true
+      },
+      "timestamp": "2026-07-13T22:54:51.566395"
+    },
+    "10d54629-8012-4f55-a2c0-6fb9e464b857": {
+      "activityId": "10d54629-8012-4f55-a2c0-6fb9e464b857",
+      "userId": "8a919e59-832d-4ac2-8bbe-a5371a3e07ca",
+      "date": "2026-07-13",
+      "category": "energy",
+      "emissionValue": 3.311,
+      "metadata": {
+        "electricity": 8.0,
+        "appliances": {
+          "Laptop/Computer": 5.0,
+          "Television": 2.0
+        },
+        "renewable": false
+      },
+      "timestamp": "2026-07-13T22:54:51.567491"
+    },
+    "d3f8aadd-19c3-457b-afe0-81a31c584ed6": {
+      "activityId": "d3f8aadd-19c3-457b-afe0-81a31c584ed6",
+      "userId": "a0450c1a-1fee-4b49-8f3c-67aa137b3b67",
+      "date": "2026-07-13",
+      "category": "travel",
+      "emissionValue": 0.0,
+      "metadata": {
+        "transportType": "Walking",
+        "distance": 1.0,
+        "passengers": 1
+      },
+      "timestamp": "2026-07-13T22:59:45.476051"
+    },
+    "9c3def06-7d53-46f9-90e4-a94c6c3e513e": {
+      "activityId": "9c3def06-7d53-46f9-90e4-a94c6c3e513e",
+      "userId": "a0450c1a-1fee-4b49-8f3c-67aa137b3b67",
+      "date": "2026-07-13",
+      "category": "travel",
+      "emissionValue": 1.7999999999999998,
+      "metadata": {
+        "transportType": "Petrol Car",
+        "distance": 10.0,
+        "passengers": 1
+      },
+      "timestamp": "2026-07-13T23:03:04.142563"
+    }
+  },
+  "suggestions": {
+    "9482a4ed-0637-43a6-bbc6-ee1314e12670": {
+      "suggestionId": "d9838dba-d55f-4a0d-a887-b10857267fae",
+      "userId": "9482a4ed-0637-43a6-bbc6-ee1314e12670",
+      "recommendations": [
+        {
+          "habitChange": "Set up a weekly carpool with coworkers or classmates.",
+          "estimatedSavings": 1.8,
+          "difficulty": "Easy",
+          "impactScore": 75
+        },
+        {
+          "habitChange": "Walk or bicycle for all trips under 3 kilometers instead of driving.",
+          "estimatedSavings": 2.2,
+          "difficulty": "Medium",
+          "impactScore": 85
+        },
+        {
+          "habitChange": "Use public transit (buses or trains) for your daily commute 3 days a week.",
+          "estimatedSavings": 3.5,
+          "difficulty": "Medium",
+          "impactScore": 90
+        }
+      ],
+      "timestamp": "2026-07-13T22:43:51.545591"
+    },
+    "43794e45-f602-4dad-a740-a6e07bb1ba57": {
+      "suggestionId": "b3effbb4-fab7-43c7-b5eb-4bebb86c47b8",
+      "userId": "43794e45-f602-4dad-a740-a6e07bb1ba57",
+      "recommendations": [
+        {
+          "habitChange": "Set up a weekly carpool with coworkers or classmates.",
+          "estimatedSavings": 1.8,
+          "difficulty": "Easy",
+          "impactScore": 75
+        },
+        {
+          "habitChange": "Walk or bicycle for all trips under 3 kilometers instead of driving.",
+          "estimatedSavings": 2.2,
+          "difficulty": "Medium",
+          "impactScore": 85
+        },
+        {
+          "habitChange": "Use public transit (buses or trains) for your daily commute 3 days a week.",
+          "estimatedSavings": 3.5,
+          "difficulty": "Medium",
+          "impactScore": 90
+        }
+      ],
+      "timestamp": "2026-07-13T22:44:02.344807"
+    },
+    "90877d17-4a67-40c0-ada5-a111162e051a": {
+      "suggestionId": "20a441ca-3505-4d89-88eb-3a81e36732e7",
+      "userId": "90877d17-4a67-40c0-ada5-a111162e051a",
+      "recommendations": [
+        {
+          "habitChange": "Install smart LED bulbs and configure timers to turn off unoccupied rooms.",
+          "estimatedSavings": 0.8,
+          "difficulty": "Easy",
+          "impactScore": 60
+        },
+        {
+          "habitChange": "Unplug standby electronics and chargers, or use power strips to curb 'vampire power'.",
+          "estimatedSavings": 0.5,
+          "difficulty": "Easy",
+          "impactScore": 50
+        },
+        {
+          "habitChange": "Optimize heating/cooling by setting thermostat to 24\u00b0C in summer and 20\u00b0C in winter.",
+          "estimatedSavings": 3.0,
+          "difficulty": "Medium",
+          "impactScore": 88
+        }
+      ],
+      "timestamp": "2026-07-13T22:44:23.782053"
+    },
+    "d07cd21d-5860-4f70-af19-479334f7e5dc": {
+      "suggestionId": "41c838be-f9b6-48e2-9922-4a2c54e94e0c",
+      "userId": "d07cd21d-5860-4f70-af19-479334f7e5dc",
+      "recommendations": [
+        {
+          "habitChange": "Install smart LED bulbs and configure timers to turn off unoccupied rooms.",
+          "estimatedSavings": 0.8,
+          "difficulty": "Easy",
+          "impactScore": 60
+        },
+        {
+          "habitChange": "Unplug standby electronics and chargers, or use power strips to curb 'vampire power'.",
+          "estimatedSavings": 0.5,
+          "difficulty": "Easy",
+          "impactScore": 50
+        },
+        {
+          "habitChange": "Optimize heating/cooling by setting thermostat to 24\u00b0C in summer and 20\u00b0C in winter.",
+          "estimatedSavings": 3.0,
+          "difficulty": "Medium",
+          "impactScore": 88
+        }
+      ],
+      "timestamp": "2026-07-13T22:53:00.048235"
+    },
+    "8a919e59-832d-4ac2-8bbe-a5371a3e07ca": {
+      "suggestionId": "92918b91-8a7d-49f8-9fbb-5fdeddce1c09",
+      "userId": "8a919e59-832d-4ac2-8bbe-a5371a3e07ca",
+      "recommendations": [
+        {
+          "habitChange": "Install smart LED bulbs and configure timers to turn off unoccupied rooms.",
+          "estimatedSavings": 0.8,
+          "difficulty": "Easy",
+          "impactScore": 60
+        },
+        {
+          "habitChange": "Unplug standby electronics and chargers, or use power strips to curb 'vampire power'.",
+          "estimatedSavings": 0.5,
+          "difficulty": "Easy",
+          "impactScore": 50
+        },
+        {
+          "habitChange": "Optimize heating/cooling by setting thermostat to 24\u00b0C in summer and 20\u00b0C in winter.",
+          "estimatedSavings": 3.0,
+          "difficulty": "Medium",
+          "impactScore": 88
+        }
+      ],
+      "timestamp": "2026-07-13T22:54:51.569487"
+    },
+    "a0450c1a-1fee-4b49-8f3c-67aa137b3b67": {
+      "suggestionId": "fe917c9a-39ac-48ab-89ea-ef25eb8cf6e8",
+      "userId": "a0450c1a-1fee-4b49-8f3c-67aa137b3b67",
+      "recommendations": [
+        {
+          "habitChange": "Set up a weekly carpool with coworkers or classmates.",
+          "estimatedSavings": 1.8,
+          "difficulty": "Easy",
+          "impactScore": 75
+        },
+        {
+          "habitChange": "Walk or bicycle for all trips under 3 kilometers instead of driving.",
+          "estimatedSavings": 2.2,
+          "difficulty": "Medium",
+          "impactScore": 85
+        },
+        {
+          "habitChange": "Use public transit (buses or trains) for your daily commute 3 days a week.",
+          "estimatedSavings": 3.5,
+          "difficulty": "Medium",
+          "impactScore": 90
+        }
+      ],
+      "timestamp": "2026-07-13T22:57:40.376067"
+    }
+  }
+}
